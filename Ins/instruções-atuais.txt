@@ -1,4 +1,7 @@
 add x2, x0, x1
 mv x2, 35
 mv x1, 3
-beq x1, x2, -1
+sw x1, 0(x0)
+lw x3, 0(x1)
+beq x1, x2, -
+jmp x0, -1
