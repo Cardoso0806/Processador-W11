@@ -103,9 +103,6 @@
       <a name="appearance" val="classic"/>
       <a name="facing" val="north"/>
     </comp>
-    <comp lib="0" loc="(810,450)" name="Ground">
-      <a name="width" val="32"/>
-    </comp>
     <comp lib="1" loc="(330,40)" name="OR Gate">
       <a name="facing" val="west"/>
       <a name="size" val="30"/>
@@ -258,7 +255,6 @@
     <wire from="(800,200)" to="(800,220)"/>
     <wire from="(810,130)" to="(810,220)"/>
     <wire from="(810,270)" to="(810,430)"/>
-    <wire from="(810,430)" to="(810,450)"/>
     <wire from="(820,120)" to="(820,220)"/>
   </circuit>
   <circuit name="Registrador">
@@ -795,8 +791,8 @@
       <a name="value" val="0x0"/>
       <a name="width" val="32"/>
     </comp>
-    <comp lib="0" loc="(670,970)" name="Constant">
-      <a name="facing" val="south"/>
+    <comp lib="0" loc="(710,950)" name="Constant">
+      <a name="facing" val="north"/>
     </comp>
     <comp lib="2" loc="(1270,360)" name="Multiplexer">
       <a name="select" val="4"/>
@@ -1089,7 +1085,7 @@
     <wire from="(620,210)" to="(640,210)"/>
     <wire from="(620,240)" to="(950,240)"/>
     <wire from="(620,250)" to="(650,250)"/>
-    <wire from="(620,280)" to="(940,280)"/>
+    <wire from="(620,280)" to="(920,280)"/>
     <wire from="(620,290)" to="(660,290)"/>
     <wire from="(620,320)" to="(1170,320)"/>
     <wire from="(620,330)" to="(670,330)"/>
@@ -1119,13 +1115,11 @@
     <wire from="(650,250)" to="(650,890)"/>
     <wire from="(660,290)" to="(660,890)"/>
     <wire from="(670,330)" to="(670,890)"/>
-    <wire from="(670,970)" to="(670,980)"/>
-    <wire from="(670,980)" to="(710,980)"/>
     <wire from="(680,370)" to="(680,890)"/>
     <wire from="(690,410)" to="(690,890)"/>
     <wire from="(700,450)" to="(700,890)"/>
     <wire from="(710,490)" to="(710,890)"/>
-    <wire from="(710,930)" to="(710,980)"/>
+    <wire from="(710,930)" to="(710,950)"/>
     <wire from="(720,530)" to="(720,890)"/>
     <wire from="(730,570)" to="(730,890)"/>
     <wire from="(740,610)" to="(740,890)"/>
@@ -1136,6 +1130,9 @@
     <wire from="(80,710)" to="(220,710)"/>
     <wire from="(80,710)" to="(80,910)"/>
     <wire from="(80,910)" to="(630,910)"/>
+    <wire from="(920,220)" to="(1060,220)"/>
+    <wire from="(920,220)" to="(920,280)"/>
+    <wire from="(920,280)" to="(940,280)"/>
     <wire from="(940,280)" to="(940,310)"/>
     <wire from="(940,310)" to="(1180,310)"/>
     <wire from="(940,330)" to="(1160,330)"/>
@@ -1155,9 +1152,7 @@
     <wire from="(960,1550)" to="(970,1550)"/>
     <wire from="(960,1570)" to="(960,1590)"/>
     <wire from="(960,1590)" to="(970,1590)"/>
-    <wire from="(960,200)" to="(960,220)"/>
-    <wire from="(960,220)" to="(1060,220)"/>
-    <wire from="(960,220)" to="(960,290)"/>
+    <wire from="(960,200)" to="(960,290)"/>
     <wire from="(960,290)" to="(1200,290)"/>
     <wire from="(960,350)" to="(1140,350)"/>
     <wire from="(960,350)" to="(960,440)"/>
@@ -2167,7 +2162,7 @@
       <a name="addrWidth" val="4"/>
       <a name="appearance" val="logisim_evolution"/>
       <a name="contents">addr/data: 4 16
-a2 1332 331 105f 11*0 fef0
+a2 1332 331 220 183 1a3 9*0 fef0
 </a>
       <a name="dataWidth" val="16"/>
       <a name="labelvisible" val="true"/>
@@ -2306,8 +2301,8 @@ a2 1332 331 105f 11*0 fef0
     <wire from="(100,250)" to="(230,250)"/>
     <wire from="(100,270)" to="(140,270)"/>
     <wire from="(100,320)" to="(210,320)"/>
-    <wire from="(110,360)" to="(110,700)"/>
-    <wire from="(110,700)" to="(250,700)"/>
+    <wire from="(110,360)" to="(110,680)"/>
+    <wire from="(110,680)" to="(470,680)"/>
     <wire from="(1190,390)" to="(1200,390)"/>
     <wire from="(1200,390)" to="(1200,620)"/>
     <wire from="(1220,200)" to="(1220,390)"/>
@@ -2335,8 +2330,6 @@ a2 1332 331 105f 11*0 fef0
     <wire from="(230,250)" to="(230,350)"/>
     <wire from="(230,250)" to="(570,250)"/>
     <wire from="(230,350)" to="(270,350)"/>
-    <wire from="(250,680)" to="(250,700)"/>
-    <wire from="(250,680)" to="(470,680)"/>
     <wire from="(270,230)" to="(270,310)"/>
     <wire from="(270,230)" to="(610,230)"/>
     <wire from="(280,190)" to="(280,220)"/>
@@ -2364,10 +2357,9 @@ a2 1332 331 105f 11*0 fef0
     <wire from="(610,230)" to="(950,230)"/>
     <wire from="(680,620)" to="(1200,620)"/>
     <wire from="(680,620)" to="(680,640)"/>
+    <wire from="(760,630)" to="(1510,630)"/>
+    <wire from="(760,630)" to="(760,640)"/>
     <wire from="(760,640)" to="(760,650)"/>
-    <wire from="(760,640)" to="(790,640)"/>
-    <wire from="(790,630)" to="(1510,630)"/>
-    <wire from="(790,630)" to="(790,640)"/>
     <wire from="(850,390)" to="(860,390)"/>
     <wire from="(860,390)" to="(860,610)"/>
     <wire from="(880,210)" to="(880,390)"/>
