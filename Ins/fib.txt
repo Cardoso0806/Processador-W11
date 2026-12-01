@@ -1,0 +1,14 @@
+mv x1, 0	# a = 0
+mv x2, 1	# b = 1
+mv x3, 0	# ac = 0
+mv x4, 0	# i = 0
+mv x5, 31	# max = 31
+mv x6, 1	# sum = 1
+beq x5, x4, 6	# while i != max
+add x3, x1, x2	# ac = a + b
+add x1, x0, x2	# a = b
+add x2, x0, x3	# b = ac
+add x4, x4, x6	# i += sum
+jmp x0, -5	
+sw x3, 0(x0)	
+jmp x0, -13	
